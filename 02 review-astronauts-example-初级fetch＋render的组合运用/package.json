@@ -1,0 +1,16 @@
+{
+  "name": "review-astronauts-example-start",
+  "version": "1.0.0",
+  "scripts": {
+  "start": "parcel index.html",
+  "dev": "parcel index.html",
+  "build": "parcel build index.html"
+},
+  "author": "vincent",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "parcel": "^2.16.3"
+  }
+}
